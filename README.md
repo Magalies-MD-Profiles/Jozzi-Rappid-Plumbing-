@@ -1,3 +1,3 @@
-# Jozzi-Rappid-Plumbing-
+# Jozzi-Rappid-plumbing-
 
 Initial repository setup for Zip2Git.
